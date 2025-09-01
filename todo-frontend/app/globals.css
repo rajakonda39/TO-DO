@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background: linear-gradient(to bottom right, rgb(250 245 255), rgb(253 242 248), rgb(239 246 255));
+    min-height: 100vh;
+  }
+}
+
+.glass-card {
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border-radius: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.color-button {
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s;
+  transform: scale(1);
+}
+
+.color-button:hover {
+  transform: scale(1.05);
+}
+
+.primary-button {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(to right, rgb(168 85 247), rgb(236 72 153));
+  color: white;
+  border-radius: 0.75rem;
+  font-weight: 500;
+  transition: all 0.3s;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.primary-button:hover {
+  background: linear-gradient(to right, rgb(147 51 234), rgb(219 39 119));
+  transform: scale(1.05);
+}
+
+.secondary-button {
+  padding: 0.75rem 1.5rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  border: 2px solid rgb(229 231 235);
+  border-radius: 0.75rem;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.secondary-button:hover {
+  background-color: rgb(249 250 251);
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: 2px solid rgb(229 231 235);
+  border-radius: 0.75rem;
+  transition: all 0.3s;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: rgb(168 85 247);
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.1);
+}
+
+.textarea-field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: 2px solid rgb(229 231 235);
+  border-radius: 0.75rem;
+  transition: all 0.3s;
+  resize: none;
+}
+
+.textarea-field:focus {
+  outline: none;
+  border-color: rgb(168 85 247);
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.1);
+}
